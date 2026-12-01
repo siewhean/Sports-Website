@@ -22,7 +22,7 @@ services:
         ipv4_address: 172.30.0.2
 
   redis:
-    image: redis:8.10-alpine@sha256:3811787313eba226a2ef38658c6ccb91cd5e110edc89c37767de373120a0e5a0
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     restart: unless-stopped
     mem_limit: 768m
     cpus: 0.5
